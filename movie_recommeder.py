@@ -1,3 +1,31 @@
+movies = {
+    "inception":{"genre":"Sci-Fi","rating":7.9},
+    "Avengers":{"genre":"Action,"rating":8.4},
+                "Coco":{"genre":"Animation","rating":8.4}}
+    mylist=[]
+
+def add_movie():
+name=input("Movie name:")
+if name in movies:print("Already in list.")else:
+    genre = input("Genre: ")rating=
+    float(input("Rating:"))movies[name] ={"genre":genre,"rating":rating}
+    print("Added.")
+
+def remove_movie():
+    name = input("Movie name to delte:")
+    if name in movies del movies[name] 
+    print("Deleted.")
+else:
+print("Not found.")
+
+def search_movie(word):
+    found[]
+    for m in movies:
+        if word.lower() in
+        m.lower():
+            found.append(m)
+            return found
+
 def recommend(genre):
     rec = []
     total = 0
