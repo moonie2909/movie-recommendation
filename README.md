@@ -3,8 +3,10 @@
 A Python mini-application developed. The program stores a collection of movies and helps users search by keyword, filter recommendations by genre, and manage a personal watchlist.
 
 ## Team Members
-Jannah Khalid Balushi (st13684) Movie Database, Add, Remove, and Search Functions
-Ahllah Khalil Albalushi (st13863) Genre Recommendations, Watchlist, Tuple/Set Operations, and Main Menu
+Jannah Khalid Balushi (st13684) 
+Movie Database, Add, Remove, and Search Functions
+Ahllah Khalil Albalushi (st13863) 
+Genre Recommendations, Watchlist, Tuple/Set Operations, and Main Menu
 
 ## (LO4 & LO5)
 Dictionaries: Nested dictionary storing movie titles, genres, and ratings.
